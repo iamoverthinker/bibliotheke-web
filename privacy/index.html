@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Bibliotheke(비블리오테케) iOS 앱의 개인정보 처리방침입니다.">
   <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://bibliotheke.pages.dev/privacy">
   <title>개인정보 처리방침 — Bibliotheke</title>
   <script>
     (function(){try{var q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase();var s=(localStorage.getItem("bibliotheke_lang")||"").toLowerCase();var n=(navigator.language||"ko").toLowerCase();var l=(q==="ko"||q==="en")?q:((s==="ko"||s==="en")?s:(n.indexOf("ko")===0?"ko":"en"));document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l);}catch(e){document.documentElement.setAttribute("data-lang","ko");}})();
@@ -28,8 +29,7 @@
       </div>
       <nav class="site-nav" aria-label="Primary navigation">
         <a class="nav-link" href="/"><span data-lang="ko">홈</span><span data-lang="en">Home</span></a>
-        <a class="nav-link" href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
-        <a class="nav-link" href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+        <a class="nav-link" href="/support"><span data-lang="ko">지원 및 FAQ</span><span data-lang="en">Support &amp; FAQ</span></a>
         <a class="nav-link" href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy</span></a>
         <a class="nav-link" href="/terms"><span data-lang="ko">이용약관</span><span data-lang="en">Terms</span></a>
       </nav>
@@ -52,11 +52,11 @@
       <div class="callout">
         <p data-lang="ko">
           <strong>핵심 요약:</strong> Bibliotheke는 별도의 회원가입이나 개발자 운영 서버가 없습니다.
-          사용자가 입력한 모든 기록과 이미지는 사용자 기기와 개인 Apple iCloud에만 저장되며, 개발자는 이를 수집하거나 열람하지 않습니다.
+          사용자가 입력한 모든 기록은 사용자 기기와 개인 Apple iCloud에만 저장되며, 개발자는 이를 수집하거나 열람하지 않습니다.
         </p>
         <p data-lang="en">
           <strong>In brief:</strong> Bibliotheke does not require an account and operates no developer servers.
-          All your records and images stay on your device and in your personal Apple iCloud, and are never collected or viewed by the developer.
+          All your records stay on your device and in your personal Apple iCloud, and are never collected or viewed by the developer.
         </p>
       </div>
 
@@ -66,19 +66,19 @@
           <span data-lang="en">1. Information We Do Not Collect</span>
         </h2>
         <div data-lang="ko">
-          <p>Bibliotheke(이하 "앱")는 사용자의 프라이버시를 최우선으로 설계되었으며, 다음과 같은 정보를 수집하지 않습니다.</p>
+          <p>Bibliotheke(이하 "앱")는 사용자의 개인정보를 별도 서버로 수집하지 않습니다.</p>
           <ul>
             <li>회원가입 및 로그인을 요구하지 않으며, 이름·이메일·전화번호 등 계정 정보를 수집하지 않습니다.</li>
             <li>책·영화·드라마·공연·전시·문장 기록, 별점, 메모, 닉네임 및 선택한 이미지는 개발자 서버로 전송되지 않습니다.</li>
-            <li>행동 분석 SDK, 광고 SDK, 크로스 앱 추적(Tracking) 기술을 사용하지 않습니다.</li>
+            <li>광고 SDK, 행동 분석 SDK 및 제3자 추적(Tracking) 기술을 사용하지 않으며, 사용자 정보를 제3자에게 판매하거나 제공하지 않습니다.</li>
           </ul>
         </div>
         <div data-lang="en">
-          <p>Bibliotheke (the "App") is built with privacy first and does not collect personal data on developer-owned servers:</p>
+          <p>Bibliotheke (the "App") does not collect personal data on developer-owned servers:</p>
           <ul>
             <li>No registration or sign-in is required; we do not collect your name, email address, phone number, or account credentials.</li>
-            <li>Your book, movie, stage, exhibition, and passage records, ratings, notes, nickname, and selected photos are never sent to the developer.</li>
-            <li>The App includes no analytics SDKs, no advertising SDKs, and no third-party tracking.</li>
+            <li>Your book, movie, stage, exhibition, and passage records, ratings, notes, nickname, and selected images are never sent to the developer.</li>
+            <li>The App includes no advertising SDKs, no analytics SDKs, and no third-party tracking, and never sells or shares user data.</li>
           </ul>
         </div>
       </article>
@@ -89,19 +89,19 @@
           <span data-lang="en">2. Local Storage &amp; iCloud Sync</span>
         </h2>
         <div data-lang="ko">
-          <p>앱에서 생성한 모든 기록 데이터는 다음과 같이 저장됩니다.</p>
+          <p>앱에서 생성한 기록은 다음과 같이 저장됩니다.</p>
           <ul>
-            <li><strong>기기 내부 저장:</strong> 텍스트 기록은 Apple CoreData 로컬 데이터베이스에, 표지·포스터 등 이미지는 앱 내부 파일 저장소에 저장됩니다.</li>
-            <li><strong>Apple iCloud 동기화:</strong> 기기에서 iCloud를 사용 중인 경우, 기록 데이터는 사용자의 개인 Apple iCloud 계정 내 비공개 영역(CloudKit Private Database)을 통해 동일 Apple 계정의 기기 간에 동기화됩니다.</li>
-            <li>개발자는 사용자의 CloudKit Private Database에 접근하거나 저장된 내용을 조회할 수 없으며, iCloud 데이터 처리는 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침</a>의 적용을 받습니다.</li>
+            <li><strong>기기 내부 저장:</strong> 기록 데이터는 Apple CoreData 로컬 데이터베이스에, 불러오거나 직접 선택한 표지·포스터 이미지는 앱 내부 파일 저장소에 저장됩니다.</li>
+            <li><strong>Apple iCloud 동기화:</strong> 기기에서 iCloud를 사용 중인 경우, CoreData 기록 데이터는 사용자의 개인 Apple iCloud 계정 내 비공개 영역(CloudKit Private Database)을 통해 동일 Apple 계정의 기기 간에 동기화됩니다.</li>
+            <li>개발자는 사용자의 iCloud 비공개 영역에 접근하거나 내용을 조회할 수 없으며, iCloud 처리는 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침</a>을 따릅니다.</li>
           </ul>
         </div>
         <div data-lang="en">
           <p>Records you create in the App are stored as follows:</p>
           <ul>
-            <li><strong>On-device storage:</strong> Text records are stored locally via CoreData, and downloaded or selected cover/poster images are stored inside the App's local image storage.</li>
-            <li><strong>Apple iCloud sync:</strong> When iCloud is enabled on your device, your records sync across devices signed into the same Apple Account via Apple's CloudKit Private Database.</li>
-            <li>The developer cannot access or read your CloudKit Private Database. Data stored in iCloud is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>.</li>
+            <li><strong>On-device storage:</strong> Text records are stored locally via CoreData, and downloaded or selected cover/poster images are stored inside the App's local file storage.</li>
+            <li><strong>Apple iCloud sync:</strong> When iCloud is enabled on your device, CoreData records sync across devices signed into the same Apple Account via Apple's CloudKit Private Database.</li>
+            <li>The developer cannot access or view your CloudKit Private Database. iCloud data handling is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>.</li>
           </ul>
         </div>
       </article>
@@ -112,17 +112,17 @@
           <span data-lang="en">3. Device Permissions</span>
         </h2>
         <div data-lang="ko">
-          <p>앱은 아래 기능을 사용할 때에만 해당 기기 권한을 요청합니다. 권한을 허용하지 않아도 직접 입력 등 기본 기능은 이용할 수 있습니다.</p>
+          <p>앱은 아래 기능을 사용할 때에만 해당 권한을 요청하며, 권한을 허용하지 않아도 직접 입력 등 기본 기능은 이용할 수 있습니다.</p>
           <ul>
-            <li><strong>카메라:</strong> 도서 바코드(ISBN) 스캔 및 책 속 문장 텍스트 인식(Live Text)에 사용됩니다. 카메라 영상과 인식 처리는 기기 내에서만 수행되며 개발자 서버로 전송되지 않습니다.</li>
-            <li><strong>사진 라이브러리:</strong> 프로필 이미지 또는 공연·전시 포스터·티켓 이미지를 사용자가 직접 선택할 때에만 사용됩니다.</li>
+            <li><strong>카메라:</strong> 도서 바코드(ISBN) 스캔 및 책 속 문장 텍스트 인식(Live Text)·촬영에 사용됩니다. 카메라 영상과 텍스트 인식 처리는 기기 내에서만 수행되며 개발자 서버로 전송되지 않습니다.</li>
+            <li><strong>사진 라이브러리:</strong> 공연·전시 포스터 또는 티켓 이미지를 등록하거나, 책 페이지 사진에서 문장을 불러올 때 사용자가 직접 이미지를 선택하는 용도로만 사용됩니다.</li>
           </ul>
         </div>
         <div data-lang="en">
-          <p>The App requests device permissions only when you use the corresponding feature. You can still use core features such as manual entry without granting optional permissions.</p>
+          <p>The App requests device permissions only when you use the corresponding feature. Core features such as manual entry remain available even without optional permissions.</p>
           <ul>
-            <li><strong>Camera:</strong> Used solely for scanning book barcodes (ISBN) and recognizing text in book passages via Live Text. All camera processing happens on-device and is never sent to a developer server.</li>
-            <li><strong>Photo Library:</strong> Used solely when you choose a profile image or a poster/ticket photo for a performance or exhibition record.</li>
+            <li><strong>Camera:</strong> Used solely for scanning book barcodes (ISBN) and capturing or recognizing book passages via Live Text. All camera processing runs on-device and is never sent to a developer server.</li>
+            <li><strong>Photo Library:</strong> Used solely when you select a poster/ticket image for a performance or exhibition, or pick a photo of a book page to extract a passage.</li>
           </ul>
         </div>
       </article>
@@ -134,14 +134,14 @@
         </h2>
         <div data-lang="ko">
           <p>
-            사용자가 책, 영화·드라마, 공연, 전시 정보를 검색하거나 조회할 때, 검색어·ISBN·작품 ID 등 조회에 필요한 최소한의 요청 파라미터가 아래 외부 API 제공처로 직접 전송됩니다.
-            이 과정에서 발생하는 네트워크 요청(IP 주소 등 표준 HTTP 요청 정보 포함)에는 각 제공처의 개인정보 처리방침과 이용약관이 적용됩니다.
+            사용자가 책, 영화·드라마, 공연, 전시 정보를 검색·조회하거나 표지·포스터 이미지를 불러올 때, 검색어·ISBN·작품 ID 등 조회에 필요한 최소 요청 정보가 아래 외부 제공처로 직접 전송됩니다.
+            이 과정에서 발생하는 표준 네트워크 요청 정보에는 각 제공처의 개인정보 처리방침과 약관이 적용됩니다.
           </p>
         </div>
         <div data-lang="en">
           <p>
-            When you search for or fetch details of a book, film, stage show, or exhibition, only the minimum lookup parameters required (such as search keywords, ISBN, or item ID) are sent directly to the respective third-party API provider.
-            Standard network request metadata (such as IP address) is subject to each provider's own privacy policy and terms.
+            When you search for titles, view details, or load cover/poster images, only the minimum lookup parameters required (such as search keywords, ISBN, or item ID) are sent directly to the respective third-party API provider.
+            Standard network request data is subject to each provider's own privacy policy and terms.
           </p>
         </div>
         <ul class="api-list">
@@ -178,20 +178,20 @@
           <span data-lang="en">5. Data Retention &amp; Deletion</span>
         </h2>
         <div data-lang="ko">
-          <p>모든 기록은 사용자가 삭제하기 전까지 사용자 기기 및 개인 iCloud에 보관됩니다. 사용자는 언제든지 다음 방법으로 데이터를 삭제할 수 있습니다.</p>
+          <p>모든 기록은 사용자가 직접 삭제하기 전까지 기기 및 개인 iCloud에 보관되며, 언제든지 아래 방법으로 삭제할 수 있습니다.</p>
           <ul>
             <li><strong>개별 항목 삭제:</strong> 각 매체의 상세 화면 또는 보관함 스와이프 삭제 기능으로 개별 기록을 삭제할 수 있습니다.</li>
             <li><strong>전체 데이터 초기화:</strong> 앱 내 <em>설정 &gt; 데이터 관리 &gt; 데이터 초기화</em>를 실행하면 기기에 저장된 모든 기록(책, 영화, 공연, 전시, 문장, 프로필)과 앱 내부에 저장된 표지·포스터 이미지가 삭제되며, iCloud 동기화가 켜져 있는 경우 삭제 상태가 동기화됩니다.</li>
-            <li><strong>iCloud 저장 공간 관리:</strong> iOS <em>설정 &gt; [사용자 이름] &gt; iCloud &gt; 저장 공간 관리</em>에서 Bibliotheke 관련 iCloud 데이터를 직접 확인하거나 삭제할 수 있습니다.</li>
+            <li><strong>iCloud 저장 공간 관리:</strong> iOS <em>설정 &gt; [사용자 이름] &gt; iCloud &gt; 저장 공간 관리</em>에서 Bibliotheke 관련 iCloud 데이터를 직접 관리하거나 삭제할 수 있습니다.</li>
           </ul>
-          <p class="caption">개발자는 사용자의 기록을 별도로 백업하거나 보관하지 않으므로, 초기화 또는 삭제된 데이터는 복구할 수 없습니다.</p>
+          <p class="caption">개발자는 사용자의 기록을 별도로 백업하지 않으므로, 삭제되거나 초기화된 데이터는 복구할 수 없습니다.</p>
         </div>
         <div data-lang="en">
-          <p>Your records remain on your device and in your personal iCloud until you delete them. You can remove your data at any time:</p>
+          <p>Your records remain on your device and in your personal iCloud until you delete them. You can delete your data at any time:</p>
           <ul>
-            <li><strong>Delete individual items:</strong> Remove records individually from any item's detail view or by swiping left in your shelf lists.</li>
+            <li><strong>Delete individual items:</strong> Remove records from any item's detail view or by swiping left in shelf lists.</li>
             <li><strong>Reset all data:</strong> Go to <em>Settings &gt; Data Management &gt; Reset Data</em> inside the App to erase all records (books, movies, stage shows, exhibitions, passages, profile) and locally stored cover/poster images. If iCloud sync is active, deletions sync to iCloud.</li>
-            <li><strong>Manage iCloud storage:</strong> You can also review or remove iCloud data via iOS <em>Settings &gt; [Your Name] &gt; iCloud &gt; Manage Account Storage</em>.</li>
+            <li><strong>Manage iCloud storage:</strong> Review or delete iCloud data via iOS <em>Settings &gt; [Your Name] &gt; iCloud &gt; Manage Account Storage</em>.</li>
           </ul>
           <p class="caption">Because the developer does not store backups of your data, deleted or reset records cannot be recovered.</p>
         </div>
@@ -199,44 +199,29 @@
 
       <article class="prose-section">
         <h2>
-          <span data-lang="ko">6. 제3자 제공 · 추적 미실시 및 이메일 문의 처리</span>
-          <span data-lang="en">6. No Third-Party Sharing, No Tracking &amp; Support Emails</span>
-        </h2>
-        <div data-lang="ko">
-          <ul>
-            <li>앱은 사용자의 개인정보를 제3자에게 판매, 공유 또는 제공하지 않으며, 타사 앱·웹사이트에 걸친 추적(App Tracking Transparency 대상 추적)을 수행하지 않습니다.</li>
-            <li>사용자가 지원 이메일(<a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>)로 직접 문의를 보내는 경우, 발신 이메일 주소와 문의 내용은 답변 및 문제 해결 목적으로만 사용되며 별도 마케팅 용도로 활용되지 않습니다.</li>
-          </ul>
-        </div>
-        <div data-lang="en">
-          <ul>
-            <li>We do not sell, share, or disclose personal data to third parties and do not track you across apps or websites.</li>
-            <li>If you contact us by email (<a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>), your email address and message content are used solely to respond to your inquiry and resolve support issues, never for marketing.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="prose-section">
-        <h2>
-          <span data-lang="ko">7. 방침 변경 및 문의처</span>
-          <span data-lang="en">7. Policy Updates &amp; Contact</span>
+          <span data-lang="ko">6. 이메일 문의 처리 및 방침 변경</span>
+          <span data-lang="en">6. Support Emails, Updates &amp; Contact</span>
         </h2>
         <div data-lang="ko">
           <p>
-            법령, Apple 정책 또는 앱 기능 변경에 따라 본 개인정보 처리방침이 수정될 수 있으며, 변경 시 본 페이지에 시행일과 함께 게시합니다.
+            사용자가 이메일(<a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>)로 문의를 보내는 경우, 발신 주소와 문의 내용은 답변 및 문제 해결 목적에만 사용되며 답변 완료 후 불필요하게 보관하거나 다른 용도로 이용하지 않습니다.
           </p>
           <p>
-            개인정보 처리와 관련한 문의는 아래 이메일로 연락해 주세요.<br>
-            <strong>이메일:</strong> <a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>
+            법령, Apple 정책 또는 앱 기능 변경에 따라 본 방침이 수정될 수 있으며, 변경 시 본 페이지에 시행일과 함께 게시합니다.
+          </p>
+          <p>
+            <strong>문의 이메일:</strong> <a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>
           </p>
         </div>
         <div data-lang="en">
           <p>
-            This Privacy Policy may be updated to reflect changes in applicable laws, Apple platform requirements, or App features. Any updates will be posted on this page with a revised effective date.
+            If you contact us by email (<a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>), your email address and message are used solely to respond to your inquiry and resolve support issues, and are never used for marketing.
           </p>
           <p>
-            If you have questions about this Privacy Policy, please contact us:<br>
-            <strong>Email:</strong> <a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>
+            This Privacy Policy may be updated to reflect changes in laws, Apple platform policies, or App features. Revisions will be posted on this page with an updated effective date.
+          </p>
+          <p>
+            <strong>Contact Email:</strong> <a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a>
           </p>
         </div>
       </article>
@@ -248,8 +233,7 @@
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy Policy</span></a>
         <a href="/terms"><span data-lang="ko">서비스 이용약관</span><span data-lang="en">Terms of Service</span></a>
-        <a href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
-        <a href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+        <a href="/support"><span data-lang="ko">지원 및 FAQ</span><span data-lang="en">Support &amp; FAQ</span></a>
       </nav>
       <div class="footer-meta">
         <span><a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a></span>

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="책, 영화·드라마, 공연, 전시, 그리고 책 속 문장을 한곳에 기록하는 개인 문화 기록장 iOS 앱 Bibliotheke(비블리오테케) 공식 안내 페이지입니다.">
   <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://bibliotheke.pages.dev/">
   <title>Bibliotheke — 개인 문화 기록장</title>
   <script>
     (function(){try{var q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase();var s=(localStorage.getItem("bibliotheke_lang")||"").toLowerCase();var n=(navigator.language||"ko").toLowerCase();var l=(q==="ko"||q==="en")?q:((s==="ko"||s==="en")?s:(n.indexOf("ko")===0?"ko":"en"));document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l);}catch(e){document.documentElement.setAttribute("data-lang","ko");}})();
@@ -27,8 +28,7 @@
       </div>
       <nav class="site-nav" aria-label="Primary navigation">
         <a class="nav-link" href="/"><span data-lang="ko">홈</span><span data-lang="en">Home</span></a>
-        <a class="nav-link" href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
-        <a class="nav-link" href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+        <a class="nav-link" href="/support"><span data-lang="ko">지원 및 FAQ</span><span data-lang="en">Support &amp; FAQ</span></a>
         <a class="nav-link" href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy</span></a>
         <a class="nav-link" href="/terms"><span data-lang="ko">이용약관</span><span data-lang="en">Terms</span></a>
       </nav>
@@ -174,10 +174,10 @@
               </h3>
               <p class="card-desc" data-lang="ko">
                 홈 화면에서는 읽는 중·관람 중 및 예정작을 매체 구분 없이 하나의 카드 스택으로 모아 필터·정렬할 수 있습니다.
-                기록 통계 화면에서는 매체별 연·월·주 차트, 장르·유형 비율, 자주 간 공연장·전시장, 누적 티켓 금액을 한눈에 살펴봅니다.
+                기록 통계 화면에서는 매체별 연·월·주 차트, 선호 장르·유형 비율, 좋아하는 작가·감독, 자주 간 공연장·전시장 통계를 한눈에 살펴봅니다.
               </p>
               <p class="card-desc" data-lang="en">
-                View all in-progress and upcoming books, movies, shows, and exhibitions in one unified Home card stack with media/status filters. Explore yearly, monthly, and weekly charts, genre ratios, top venues, and cumulative ticket spend in Insights.
+                View all in-progress and upcoming books, movies, shows, and exhibitions in one unified Home card stack with media and status filters. Explore yearly, monthly, and weekly charts, genre ratios, favorite authors and directors, and top venues in Insights.
               </p>
             </div>
           </article>
@@ -192,35 +192,23 @@
           </h2>
         </div>
 
-        <div class="card-grid two-col">
-          <a class="card card-link" href="/faq">
-            <div>
-              <div class="card-title-row">
-                <h3>
-                  <span data-lang="ko">자주 묻는 질문</span>
-                  <span data-lang="en">FAQ</span>
-                </h3>
-                <span class="card-arrow" aria-hidden="true">&rarr;</span>
-              </div>
-              <p class="card-desc" data-lang="ko">직접 입력, 검색 안내, 문장 스캔, iCloud 동기화 및 초기화에 대한 답변을 모았습니다.</p>
-              <p class="card-desc" data-lang="en">Answers on manual entry, search limits, Live Text passages, iCloud sync, and data reset.</p>
-            </div>
-          </a>
-
+        <div class="card-grid" style="margin-bottom: 14px;">
           <a class="card card-link" href="/support">
             <div>
               <div class="card-title-row">
                 <h3>
-                  <span data-lang="ko">지원 및 문의</span>
-                  <span data-lang="en">Support &amp; Contact</span>
+                  <span data-lang="ko">지원 및 자주 묻는 질문 (FAQ)</span>
+                  <span data-lang="en">Support &amp; FAQ</span>
                 </h3>
                 <span class="card-arrow" aria-hidden="true">&rarr;</span>
               </div>
-              <p class="card-desc" data-lang="ko">오류 제보나 개선 의견이 있다면 이메일 또는 빠른 문의 템플릿으로 연락해 주세요.</p>
-              <p class="card-desc" data-lang="en">Report an issue or share feedback by email using our quick inquiry template.</p>
+              <p class="card-desc" data-lang="ko">직접 입력, 검색 안내, 문장 스캔, iCloud 동기화 FAQ와 이메일 문의·빠른 문의 템플릿을 한곳에서 확인할 수 있습니다.</p>
+              <p class="card-desc" data-lang="en">Browse FAQs on manual entry, search limits, Live Text passages, and iCloud sync—or reach out via email with our quick inquiry template.</p>
             </div>
           </a>
+        </div>
 
+        <div class="card-grid two-col">
           <a class="card card-link" href="/privacy">
             <div>
               <div class="card-title-row">
@@ -258,7 +246,7 @@
             <span data-lang="en">Data Sources &amp; Attribution</span>
           </h2>
           <p class="caption" data-lang="ko">
-            Bibliotheke는 작품 검색 시 아래 외부 공개 API를 사용하며, 앱 내 본문 제목에는 SIL Open Font License 1.1의 Noto Serif KR 폰트를 사용합니다.
+            Bibliotheke는 작품 검색 시 아래 외부 공개 API를 사용하며, 앱 내 제목 폰트로 SIL Open Font License 1.1의 Noto Serif KR을 사용합니다.
           </p>
           <p class="caption" data-lang="en">
             Bibliotheke uses the following public APIs for title lookup and uses Noto Serif KR under the SIL Open Font License, Version 1.1.
@@ -294,8 +282,7 @@
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy Policy</span></a>
         <a href="/terms"><span data-lang="ko">서비스 이용약관</span><span data-lang="en">Terms of Service</span></a>
-        <a href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
-        <a href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+        <a href="/support"><span data-lang="ko">지원 및 FAQ</span><span data-lang="en">Support &amp; FAQ</span></a>
       </nav>
       <div class="footer-meta">
         <span><a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a></span>

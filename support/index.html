@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="ko" data-lang="ko" data-title-ko="지원 및 문의 — Bibliotheke" data-title-en="Support &amp; Contact — Bibliotheke">
+<html lang="ko" data-lang="ko" data-title-ko="지원 및 FAQ — Bibliotheke" data-title-en="Support &amp; FAQ — Bibliotheke">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bibliotheke(비블리오테케) iOS 앱 지원 및 문의 페이지입니다.">
+  <meta name="description" content="Bibliotheke(비블리오테케) iOS 앱 자주 묻는 질문(FAQ), 지원 및 이메일 문의 페이지입니다.">
   <meta name="color-scheme" content="light dark">
-  <title>지원 및 문의 — Bibliotheke</title>
+  <link rel="canonical" href="https://bibliotheke.pages.dev/support">
+  <title>지원 및 FAQ — Bibliotheke</title>
   <script>
     (function(){try{var q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase();var s=(localStorage.getItem("bibliotheke_lang")||"").toLowerCase();var n=(navigator.language||"ko").toLowerCase();var l=(q==="ko"||q==="en")?q:((s==="ko"||s==="en")?s:(n.indexOf("ko")===0?"ko":"en"));document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l);}catch(e){document.documentElement.setAttribute("data-lang","ko");}})();
   </script>
@@ -27,8 +28,7 @@
       </div>
       <nav class="site-nav" aria-label="Primary navigation">
         <a class="nav-link" href="/"><span data-lang="ko">홈</span><span data-lang="en">Home</span></a>
-        <a class="nav-link" href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
-        <a class="nav-link" href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+        <a class="nav-link" href="/support"><span data-lang="ko">지원 및 FAQ</span><span data-lang="en">Support &amp; FAQ</span></a>
         <a class="nav-link" href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy</span></a>
         <a class="nav-link" href="/terms"><span data-lang="ko">이용약관</span><span data-lang="en">Terms</span></a>
       </nav>
@@ -39,126 +39,428 @@
     <div class="container">
       <header class="page-header">
         <h1>
-          <span data-lang="ko">지원 및 문의</span>
-          <span data-lang="en">Support &amp; Contact</span>
+          <span data-lang="ko">지원 및 자주 묻는 질문</span>
+          <span data-lang="en">Support &amp; FAQ</span>
         </h1>
         <p class="page-meta">
-          <span data-lang="ko">Bibliotheke 사용 중 불편한 점, 오류 제보, 개선 의견을 보내주세요.</span>
-          <span data-lang="en">Have a question, bug report, or suggestion for Bibliotheke? We'd love to hear from you.</span>
+          <span data-lang="ko">사용 중 궁금한 점을 먼저 확인하고, 해결되지 않는 문제는 이메일로 문의해 주세요.</span>
+          <span data-lang="en">Check common answers below, or reach out by email if you still need help.</span>
         </p>
+        <div class="btn-row">
+          <a class="btn btn-secondary" href="#faq">
+            <span data-lang="ko">자주 묻는 질문</span>
+            <span data-lang="en">Jump to FAQ</span>
+          </a>
+          <a class="btn btn-secondary" href="#contact">
+            <span data-lang="ko">이메일 문의하기</span>
+            <span data-lang="en">Contact by Email</span>
+          </a>
+        </div>
       </header>
 
-      <section class="prose-section" aria-labelledby="email-contact-title">
-        <h2 id="email-contact-title">
-          <span data-lang="ko">이메일 문의</span>
-          <span data-lang="en">Contact by Email</span>
-        </h2>
-        <p data-lang="ko">
-          아래 이메일 주소로 문의해 주시면 평일(영업일) 기준 2~3일 이내에 순차적으로 확인 후 답변드립니다.
-        </p>
-        <p data-lang="en">
-          Send us an email anytime. We review messages in order and typically respond within 2–3 business days.
-        </p>
-
-        <div class="email-box">
-          <span>bibliotheke1124@gmail.com</span>
+      <!-- ================================================================
+           FAQ Section
+           ================================================================ -->
+      <section id="faq" class="section" aria-labelledby="faq-heading">
+        <div class="section-heading">
+          <h2 id="faq-heading">
+            <span data-lang="ko">자주 묻는 질문</span>
+            <span data-lang="en">Frequently Asked Questions</span>
+          </h2>
         </div>
 
-        <div class="btn-row">
-          <a
-            class="btn btn-primary"
-            href="mailto:bibliotheke1124@gmail.com?subject=%5BBibliotheke%5D%20%EB%AC%B8%EC%9D%98"
-            data-lang="ko"
-          >
-            메일 앱으로 문의하기
-          </a>
-          <a
-            class="btn btn-primary"
-            href="mailto:bibliotheke1124@gmail.com?subject=%5BBibliotheke%5D%20Support%20Inquiry"
-            data-lang="en"
-          >
-            Send Email
-          </a>
-
-          <button
-            type="button"
-            class="btn btn-secondary"
-            data-copy-text="bibliotheke1124@gmail.com"
-            data-toast-ko="이메일 주소가 복사되었습니다."
-            data-toast-en="Email address copied."
-          >
-            <span data-lang="ko">이메일 주소 복사</span>
-            <span data-lang="en">Copy Email Address</span>
+        <div class="filter-bar" role="group" aria-label="FAQ categories">
+          <button type="button" class="filter-chip is-active" data-faq-filter="all" aria-pressed="true">
+            <span data-lang="ko">전체</span>
+            <span data-lang="en">All</span>
           </button>
+          <button type="button" class="filter-chip" data-faq-filter="start" aria-pressed="false">
+            <span data-lang="ko">시작하기</span>
+            <span data-lang="en">Getting Started</span>
+          </button>
+          <button type="button" class="filter-chip" data-faq-filter="book-movie" aria-pressed="false">
+            <span data-lang="ko">책 · 영화</span>
+            <span data-lang="en">Books &amp; Movies</span>
+          </button>
+          <button type="button" class="filter-chip" data-faq-filter="stage-exhibition" aria-pressed="false">
+            <span data-lang="ko">공연 · 전시</span>
+            <span data-lang="en">Stage &amp; Exhibitions</span>
+          </button>
+          <button type="button" class="filter-chip" data-faq-filter="passage" aria-pressed="false">
+            <span data-lang="ko">문장</span>
+            <span data-lang="en">Passages</span>
+          </button>
+          <button type="button" class="filter-chip" data-faq-filter="sync-data" aria-pressed="false">
+            <span data-lang="ko">동기화 · 데이터</span>
+            <span data-lang="en">Sync &amp; Data</span>
+          </button>
+        </div>
+
+        <div class="faq-list">
+          <!-- 1. 시작하기 -->
+          <article class="faq-item is-open" data-category="start">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">시작하기</span><span data-lang="en">Getting Started</span></span><br>
+                <span data-lang="ko">회원가입이나 로그인을 해야 사용할 수 있나요?</span>
+                <span data-lang="en">Do I need to create an account or sign in?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                아니요. Bibliotheke는 별도의 회원가입이나 로그인이 필요 없습니다.
+                앱을 설치하면 바로 책·영화·공연·전시·문장을 기록할 수 있으며, 기기에 Apple iCloud가 켜져 있으면 개인 iCloud를 통해 자동으로 동기화됩니다.
+              </p>
+              <p data-lang="en">
+                No. Bibliotheke requires no account or sign-in. You can start recording books, films, stage performances, exhibitions, and passages immediately, and your records sync automatically through your personal Apple iCloud when enabled.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2. 시작하기 -->
+          <article class="faq-item" data-category="start">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">시작하기</span><span data-lang="en">Getting Started</span></span><br>
+                <span data-lang="ko">홈 화면의 카드 스택에는 어떤 기록이 표시되나요?</span>
+                <span data-lang="en">What appears in the Home card stack?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                홈 화면(통합 버킷)에는 현재 읽는 중·시청 중인 작품과 예정작(읽을 예정 책, 볼 예정 영화, 관람 예정 공연·전시)이 하나의 카드 스택으로 모여 표시됩니다.
+                상단 필터와 정렬 버튼으로 매체나 상태별로 골라 볼 수 있으며, 완독·관람 완료한 기록은 하단의 각 매체 보관함(책·영화·공연·전시)에서 확인할 수 있습니다.
+              </p>
+              <p data-lang="en">
+                The Home screen displays all in-progress and upcoming items (books to read or currently reading, movies to watch or watching, and upcoming stage shows and exhibitions) in a single card stack. Use the top filter and sort buttons to narrow by media or status; completed items live in each media's shelf tab.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. 시작하기 -->
+          <article class="faq-item" data-category="start">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">시작하기</span><span data-lang="en">Getting Started</span></span><br>
+                <span data-lang="ko">앱 언어를 한국어 또는 영어로 바꾸고 싶어요.</span>
+                <span data-lang="en">How do I change the app language between Korean and English?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                홈 화면 좌측 상단의 설정 아이콘을 누른 뒤 <strong>언어 설정 &gt; 현재 언어</strong>를 탭하면 iOS의 Bibliotheke 앱 설정 화면으로 바로 이동합니다. 그곳에서 선호하는 언어를 한국어 또는 영어로 선택할 수 있습니다.
+              </p>
+              <p data-lang="en">
+                Tap the Settings icon in the top-left of Home, then go to <strong>Language &gt; Current Language</strong>. This opens the iOS Settings page for Bibliotheke where you can switch between Korean and English.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. 책·영화 -->
+          <article class="faq-item" data-category="book-movie">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">책 · 영화</span><span data-lang="en">Books &amp; Movies</span></span><br>
+                <span data-lang="ko">책은 어떤 방법으로 추가할 수 있나요?</span>
+                <span data-lang="en">How can I add books to Bibliotheke?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                책 추가 화면에서 제목·저자 검색(Aladin 및 Google Books 연동), 뒷표지 ISBN 바코드 스캔, 또는 베스트셀러 목록에서 바로 선택해 추가할 수 있습니다.
+                저장 후에는 읽을 예정·읽는 중·읽음 상태와 페이지 진행률, 별점, 메모를 자유롭게 수정할 수 있습니다.
+              </p>
+              <p data-lang="en">
+                You can add books by searching title or author (via Aladin and Google Books), scanning an ISBN barcode with your camera, or browsing bestsellers. Once saved, you can update reading status, page progress, rating, and notes anytime.
+              </p>
+            </div>
+          </article>
+
+          <!-- 5. 책·영화 -->
+          <article class="faq-item" data-category="book-movie">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">책 · 영화</span><span data-lang="en">Books &amp; Movies</span></span><br>
+                <span data-lang="ko">영화나 드라마를 기록할 때 어떤 정보를 관리할 수 있나요?</span>
+                <span data-lang="en">What details can I track for movies and TV series?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                TMDB 검색을 통해 영화와 드라마의 기본 정보(포스터, 감독, 장르, 러닝타임 등)를 불러온 뒤, 볼 예정·시청 중·시청 완료 상태, 시청 날짜, 별점, 감상 메모를 저장할 수 있습니다.
+                완료한 작품은 영화 탭에서 필터·정렬하거나 스와이프해 삭제할 수 있습니다.
+              </p>
+              <p data-lang="en">
+                Search via TMDB to fetch film and TV metadata (poster, director, genres, runtime), then track watch status, watch dates, ratings, and personal notes. Finished titles can be filtered, sorted, or swiped to delete in the Movies shelf.
+              </p>
+            </div>
+          </article>
+
+          <!-- 6. 공연·전시 -->
+          <article class="faq-item" data-category="stage-exhibition">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">공연 · 전시</span><span data-lang="en">Stage &amp; Exhibitions</span></span><br>
+                <span data-lang="ko">검색해도 원하는 공연이나 전시가 나오지 않으면 어떻게 하나요?</span>
+                <span data-lang="en">What if a performance or exhibition doesn't show up in search?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                소규모 전시, 팝업, 해외 공연 등 외부 API에 등록되지 않은 작품도 기록할 수 있도록 공연·전시 검색 화면에 <strong>'직접 입력하기'</strong> 버튼이 마련되어 있습니다.
+                제목, 기간, 장소, 작가/캐스트, 티켓 금액 등을 직접 입력하고 사진 라이브러리에서 포스터나 티켓 사진을 선택해 저장할 수 있습니다.
+              </p>
+              <p data-lang="en">
+                Small exhibitions, pop-ups, or international shows may not appear in public APIs. Tap <strong>Enter Manually</strong> on the Performance or Exhibition search screen to enter the title, dates, venue, artist/cast, and ticket price yourself—and optionally attach a poster or ticket photo from your Photo Library.
+              </p>
+            </div>
+          </article>
+
+          <!-- 7. 공연·전시 -->
+          <article class="faq-item" data-category="stage-exhibition">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">공연 · 전시</span><span data-lang="en">Stage &amp; Exhibitions</span></span><br>
+                <span data-lang="ko">전시를 검색할 때 왜 잠시 기다려야 하나요? 가끔 공연이 섞여 나오기도 해요.</span>
+                <span data-lang="en">Why is there a short cooldown when searching exhibitions, and why do other events sometimes appear?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                전시 검색은 공공데이터포털 문화예술공연(통합)(KCISA) API를 사용합니다.
+                해당 API에는 짧은 시간 내 연속 호출을 제한하는 정책이 있어, 한 번 검색한 뒤 약 10초 정도의 대기 시간이 적용됩니다(입력 중 자동 검색을 하지 않고 키보드 검색 버튼을 누를 때만 요청합니다).
+                또한 공공 통합 데이터 특성상 공연이나 다른 문화행사가 함께 검색될 수 있으므로, 원하는 전시가 없다면 <strong>직접 입력하기</strong>를 이용해 주세요.
+              </p>
+              <p data-lang="en">
+                Exhibition search uses the KCISA public cultural dataset API, which enforces a strict rate limit requiring roughly a 10-second cooldown between requests (for this reason, search runs only when you submit rather than while typing).
+                Because the upstream public feed combines cultural events, non-exhibition listings may occasionally appear; if you cannot find your exhibition, use <strong>Enter Manually</strong>.
+              </p>
+            </div>
+          </article>
+
+          <!-- 8. 공연·전시 -->
+          <article class="faq-item" data-category="stage-exhibition">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">공연 · 전시</span><span data-lang="en">Stage &amp; Exhibitions</span></span><br>
+                <span data-lang="ko">예전에 관람한 공연을 검색하려면 어떻게 하나요?</span>
+                <span data-lang="en">How do I search for performances from previous years?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                공연 검색(KOPIS)은 조회 연도 기준으로 결과를 불러옵니다.
+                공연 검색 화면 상단의 <strong>연도 선택 필터</strong>에서 해당 공연이 열렸던 연도를 선택한 뒤 다시 검색해 보세요. 검색 결과에 없다면 '직접 입력하기'로 과거 관람 기록도 남길 수 있습니다.
+              </p>
+              <p data-lang="en">
+                KOPIS performance lookup queries by year. Select the year the show ran using the <strong>year filter</strong> at the top of the Performance search screen and search again. If an older show is unavailable, you can always add it via Manual Entry.
+              </p>
+            </div>
+          </article>
+
+          <!-- 9. 문장 -->
+          <article class="faq-item" data-category="passage">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">문장</span><span data-lang="en">Passages</span></span><br>
+                <span data-lang="ko">책 속 문장은 어디서 스캔하고 저장하나요?</span>
+                <span data-lang="en">Where can I scan and save book passages?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                하단 <strong>책</strong> 탭의 좌측 상단에 있는 문장 아이콘을 누르면 문장 보관함으로 이동합니다.
+                카메라 Live Text 스캔으로 책 페이지의 문장을 바로 인식하거나 직접 입력해 저장할 수 있으며, 즐겨찾기 표시와 키워드 검색도 지원합니다.
+              </p>
+              <p data-lang="en">
+                Open the <strong>Books</strong> tab and tap the Passages button in the top-left corner. You can scan quotes directly from book pages using camera Live Text or type them manually, then favorite or search your saved passages.
+              </p>
+            </div>
+          </article>
+
+          <!-- 10. 동기화·데이터 -->
+          <article class="faq-item" data-category="sync-data">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">동기화 · 데이터</span><span data-lang="en">Sync &amp; Data</span></span><br>
+                <span data-lang="ko">다른 기기에서도 내 기록을 이어서 볼 수 있나요? (iCloud 동기화)</span>
+                <span data-lang="en">Can I sync my records across devices with iCloud?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                네. 모든 기기가 같은 Apple 계정에 로그인되어 있고 iOS 설정에서 iCloud와 Bibliotheke 동기화가 켜져 있으면, 기록 데이터가 개인 Apple iCloud(CloudKit Private Database)를 통해 자동으로 동기화됩니다.
+                네트워크 상태나 iCloud 여유 공간에 따라 반영까지 잠시 시간이 걸릴 수 있습니다.
+              </p>
+              <p data-lang="en">
+                Yes. As long as your devices are signed into the same Apple Account with iCloud enabled for Bibliotheke, your records sync automatically through your personal Apple iCloud (CloudKit Private Database). Sync timing may vary briefly depending on network conditions and available iCloud storage.
+              </p>
+            </div>
+          </article>
+
+          <!-- 11. 동기화·데이터 -->
+          <article class="faq-item" data-category="sync-data">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">동기화 · 데이터</span><span data-lang="en">Sync &amp; Data</span></span><br>
+                <span data-lang="ko">설정에서 '데이터 초기화'를 누르면 어떻게 되나요? 복구할 수 있나요?</span>
+                <span data-lang="en">What happens if I tap "Reset Data" in Settings? Can it be undone?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                <strong>설정 &gt; 데이터 관리 &gt; 데이터 초기화</strong>를 실행하면 책, 영화, 공연, 전시, 문장, 프로필 기록과 앱 내부에 저장된 표지·포스터 이미지가 모두 삭제됩니다.
+                Bibliotheke는 개발자 서버에 데이터를 보관하지 않으므로, <strong>한 번 초기화된 데이터는 되돌리거나 복구할 수 없습니다.</strong> 신중하게 진행해 주세요.
+              </p>
+              <p data-lang="en">
+                Running <strong>Settings &gt; Data Management &gt; Reset Data</strong> deletes all books, movies, stage shows, exhibitions, passages, profile data, and locally saved cover/poster images.
+                Because Bibliotheke keeps no developer-side backups, <strong>reset data cannot be restored.</strong> Please proceed carefully.
+              </p>
+            </div>
+          </article>
+
+          <!-- 12. 동기화·데이터 -->
+          <article class="faq-item" data-category="sync-data">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>
+                <span class="faq-tag"><span data-lang="ko">동기화 · 데이터</span><span data-lang="en">Sync &amp; Data</span></span><br>
+                <span data-lang="ko">카메라와 사진 라이브러리 권한은 어떤 용도로만 쓰이나요?</span>
+                <span data-lang="en">How are Camera and Photo Library permissions used?</span>
+              </span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p data-lang="ko">
+                카메라 권한은 책 바코드 스캔과 문장 Live Text 인식·촬영에만 사용되며, 모든 처리는 기기 안에서 이루어집니다.
+                사진 라이브러리 권한은 공연·전시 포스터/티켓 이미지나 문장 기록용 책 페이지 사진을 직접 고를 때만 사용되며, 선택한 이미지 역시 개발자 서버로 전송되지 않습니다.
+              </p>
+              <p data-lang="en">
+                Camera access is used only for scanning book barcodes and reading or capturing book quotes via Live Text, processed entirely on your device. Photo Library access is used only when you pick a poster/ticket image or a book page photo for passages, and selected images are never uploaded to any developer server.
+              </p>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section class="prose-section" aria-labelledby="template-title">
-        <h2 id="template-title">
-          <span data-lang="ko">빠른 문의 템플릿</span>
-          <span data-lang="en">Quick Inquiry Template</span>
-        </h2>
-        <p class="caption" data-lang="ko">
-          오류나 동기화 문제를 문의하실 때 아래 항목을 함께 적어주시면 더 빠르게 원인을 확인할 수 있습니다.
-          (개발자 서버가 없어 사용자 기록을 원격 조회할 수 없으므로, 증상을 구체적으로 적어주시면 큰 도움이 됩니다.)
-        </p>
-        <p class="caption" data-lang="en">
-          When reporting a bug or sync issue, including the details below helps us diagnose it faster.
-          (Because Bibliotheke operates no developer servers, we cannot inspect your records remotely.)
-        </p>
+      <hr>
 
-        <pre id="inquiry-template-ko" class="template-box" data-lang="ko">[Bibliotheke 문의]
+      <!-- ================================================================
+           Support & Contact Section
+           ================================================================ -->
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <div class="section-heading">
+          <h2 id="contact-heading">
+            <span data-lang="ko">지원 및 문의</span>
+            <span data-lang="en">Contact Support</span>
+          </h2>
+        </div>
+
+        <div class="prose-section">
+          <p data-lang="ko">
+            FAQ에서 해결되지 않은 문제, 오류 제보, 개선 의견이 있다면 아래 이메일로 보내주세요.
+            평일(영업일) 기준 2~3일 이내에 순차적으로 확인 후 답변드립니다.
+          </p>
+          <p data-lang="en">
+            Have a bug report, question, or suggestion not covered above? Send us an email anytime—we review messages in order and typically respond within 2–3 business days.
+          </p>
+
+          <div class="email-box">
+            <span>bibliotheke1124@gmail.com</span>
+          </div>
+
+          <div class="btn-row">
+            <a
+              class="btn btn-primary"
+              href="mailto:bibliotheke1124@gmail.com?subject=%5BBibliotheke%5D%20%EB%AC%B8%EC%9D%98"
+              data-lang="ko"
+            >
+              메일 앱으로 문의하기
+            </a>
+            <a
+              class="btn btn-primary"
+              href="mailto:bibliotheke1124@gmail.com?subject=%5BBibliotheke%5D%20Support%20Inquiry"
+              data-lang="en"
+            >
+              Send Email
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-copy-text="bibliotheke1124@gmail.com"
+              data-toast-ko="이메일 주소가 복사되었습니다."
+              data-toast-en="Email address copied."
+            >
+              <span data-lang="ko">이메일 주소 복사</span>
+              <span data-lang="en">Copy Email Address</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="prose-section">
+          <h3>
+            <span data-lang="ko">빠른 문의 템플릿</span>
+            <span data-lang="en">Quick Inquiry Template</span>
+          </h3>
+          <p class="caption" data-lang="ko">
+            오류나 동기화 문제를 문의하실 때 아래 항목을 함께 적어주시면 더 빠르게 원인을 확인할 수 있습니다.
+            (개발자 서버가 없어 사용자 기록을 원격 조회할 수 없으므로, 증상을 구체적으로 적어주시면 큰 도움이 됩니다.)
+          </p>
+          <p class="caption" data-lang="en">
+            When reporting a bug or sync issue, including the details below helps us diagnose it faster.
+            (Because Bibliotheke operates no developer servers, we cannot inspect your records remotely.)
+          </p>
+
+          <pre id="inquiry-template-ko" class="template-box" data-lang="ko">[Bibliotheke 문의]
 - 기기 모델: (예: iPhone 16)
 - iOS 버전: (예: iOS 26.0)
 - 앱 버전: (예: 1.0.0)
 - 문제 내용 / 의견:
   (발생한 화면과 상황을 간단히 적어주세요)</pre>
 
-        <pre id="inquiry-template-en" class="template-box" data-lang="en">[Bibliotheke Support]
+          <pre id="inquiry-template-en" class="template-box" data-lang="en">[Bibliotheke Support]
 - Device Model: (e.g., iPhone 16)
 - iOS Version: (e.g., iOS 26.0)
 - App Version: (e.g., 1.0.0)
 - Issue / Feedback:
   (Please describe the screen and what happened)</pre>
 
-        <div class="btn-row">
-          <button
-            type="button"
-            class="btn btn-secondary"
-            data-copy-target="#inquiry-template-ko"
-            data-copy-target-en="#inquiry-template-en"
-            data-toast-ko="문의 템플릿이 복사되었습니다."
-            data-toast-en="Inquiry template copied."
-          >
-            <span data-lang="ko">문의 템플릿 복사</span>
-            <span data-lang="en">Copy Template</span>
-          </button>
+          <div class="btn-row">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-copy-target="#inquiry-template-ko"
+              data-copy-target-en="#inquiry-template-en"
+              data-toast-ko="문의 템플릿이 복사되었습니다."
+              data-toast-en="Inquiry template copied."
+            >
+              <span data-lang="ko">문의 템플릿 복사</span>
+              <span data-lang="en">Copy Template</span>
+            </button>
+          </div>
         </div>
       </section>
 
-      <section class="section" aria-labelledby="quick-links-title">
+      <section class="section" aria-labelledby="policy-links-title">
         <div class="section-heading">
-          <h2 id="quick-links-title">
-            <span data-lang="ko">먼저 확인해 보세요</span>
-            <span data-lang="en">Helpful Links</span>
+          <h2 id="policy-links-title">
+            <span data-lang="ko">관련 정책</span>
+            <span data-lang="en">Policies</span>
           </h2>
         </div>
 
         <div class="card-grid two-col">
-          <a class="card card-link" href="/faq">
-            <div>
-              <div class="card-title-row">
-                <h3>
-                  <span data-lang="ko">자주 묻는 질문 (FAQ)</span>
-                  <span data-lang="en">FAQ</span>
-                </h3>
-                <span class="card-arrow" aria-hidden="true">&rarr;</span>
-              </div>
-              <p class="card-desc" data-lang="ko">직접 입력, 전시 검색 대기 시간, iCloud 동기화 등 자주 묻는 내용을 바로 확인하세요.</p>
-              <p class="card-desc" data-lang="en">Quick answers on manual entry, exhibition search cooldown, and iCloud sync.</p>
-            </div>
-          </a>
-
           <a class="card card-link" href="/privacy">
             <div>
               <div class="card-title-row">
@@ -172,6 +474,20 @@
               <p class="card-desc" data-lang="en">Learn how data is stored, how permissions work, and how to delete your records.</p>
             </div>
           </a>
+
+          <a class="card card-link" href="/terms">
+            <div>
+              <div class="card-title-row">
+                <h3>
+                  <span data-lang="ko">서비스 이용약관</span>
+                  <span data-lang="en">Terms of Service</span>
+                </h3>
+                <span class="card-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+              <p class="card-desc" data-lang="ko">무료 개인용 이용 조건, 외부 API 면책 및 데이터 보관 책임을 확인하세요.</p>
+              <p class="card-desc" data-lang="en">Review terms for personal use, external API disclaimers, and backup responsibilities.</p>
+            </div>
+          </a>
         </div>
       </section>
     </div>
@@ -182,8 +498,7 @@
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy Policy</span></a>
         <a href="/terms"><span data-lang="ko">서비스 이용약관</span><span data-lang="en">Terms of Service</span></a>
-        <a href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
-        <a href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+        <a href="/support"><span data-lang="ko">지원 및 FAQ</span><span data-lang="en">Support &amp; FAQ</span></a>
       </nav>
       <div class="footer-meta">
         <span><a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a></span>
