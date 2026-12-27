@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko" data-title-ko="지원 및 문의 — Bibliotheke" data-title-en="Support &amp; Contact — Bibliotheke">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bibliotheke(비블리오테케) iOS 앱 지원 및 문의 페이지입니다.">
+  <meta name="color-scheme" content="light dark">
+  <title>지원 및 문의 — Bibliotheke</title>
+  <script>
+    (function(){try{var q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase();var s=(localStorage.getItem("bibliotheke_lang")||"").toLowerCase();var n=(navigator.language||"ko").toLowerCase();var l=(q==="ko"||q==="en")?q:((s==="ko"||s==="en")?s:(n.indexOf("ko")===0?"ko":"en"));document.documentElement.setAttribute("data-lang",l);document.documentElement.setAttribute("lang",l);}catch(e){document.documentElement.setAttribute("data-lang","ko");}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <span class="brand-name">Bibliotheke</span>
+        <span class="brand-sub" data-lang="ko">비블리오테케</span>
+      </a>
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="true">KR</button>
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/"><span data-lang="ko">홈</span><span data-lang="en">Home</span></a>
+        <a class="nav-link" href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
+        <a class="nav-link" href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+        <a class="nav-link" href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy</span></a>
+        <a class="nav-link" href="/terms"><span data-lang="ko">이용약관</span><span data-lang="en">Terms</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <header class="page-header">
+        <h1>
+          <span data-lang="ko">지원 및 문의</span>
+          <span data-lang="en">Support &amp; Contact</span>
+        </h1>
+        <p class="page-meta">
+          <span data-lang="ko">Bibliotheke 사용 중 불편한 점, 오류 제보, 개선 의견을 보내주세요.</span>
+          <span data-lang="en">Have a question, bug report, or suggestion for Bibliotheke? We'd love to hear from you.</span>
+        </p>
+      </header>
+
+      <section class="prose-section" aria-labelledby="email-contact-title">
+        <h2 id="email-contact-title">
+          <span data-lang="ko">이메일 문의</span>
+          <span data-lang="en">Contact by Email</span>
+        </h2>
+        <p data-lang="ko">
+          아래 이메일 주소로 문의해 주시면 평일(영업일) 기준 2~3일 이내에 순차적으로 확인 후 답변드립니다.
+        </p>
+        <p data-lang="en">
+          Send us an email anytime. We review messages in order and typically respond within 2–3 business days.
+        </p>
+
+        <div class="email-box">
+          <span>bibliotheke1124@gmail.com</span>
+        </div>
+
+        <div class="btn-row">
+          <a
+            class="btn btn-primary"
+            href="mailto:bibliotheke1124@gmail.com?subject=%5BBibliotheke%5D%20%EB%AC%B8%EC%9D%98"
+            data-lang="ko"
+          >
+            메일 앱으로 문의하기
+          </a>
+          <a
+            class="btn btn-primary"
+            href="mailto:bibliotheke1124@gmail.com?subject=%5BBibliotheke%5D%20Support%20Inquiry"
+            data-lang="en"
+          >
+            Send Email
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-copy-text="bibliotheke1124@gmail.com"
+            data-toast-ko="이메일 주소가 복사되었습니다."
+            data-toast-en="Email address copied."
+          >
+            <span data-lang="ko">이메일 주소 복사</span>
+            <span data-lang="en">Copy Email Address</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="prose-section" aria-labelledby="template-title">
+        <h2 id="template-title">
+          <span data-lang="ko">빠른 문의 템플릿</span>
+          <span data-lang="en">Quick Inquiry Template</span>
+        </h2>
+        <p class="caption" data-lang="ko">
+          오류나 동기화 문제를 문의하실 때 아래 항목을 함께 적어주시면 더 빠르게 원인을 확인할 수 있습니다.
+          (개발자 서버가 없어 사용자 기록을 원격 조회할 수 없으므로, 증상을 구체적으로 적어주시면 큰 도움이 됩니다.)
+        </p>
+        <p class="caption" data-lang="en">
+          When reporting a bug or sync issue, including the details below helps us diagnose it faster.
+          (Because Bibliotheke operates no developer servers, we cannot inspect your records remotely.)
+        </p>
+
+        <pre id="inquiry-template-ko" class="template-box" data-lang="ko">[Bibliotheke 문의]
+- 기기 모델: (예: iPhone 16)
+- iOS 버전: (예: iOS 26.0)
+- 앱 버전: (예: 1.0.0)
+- 문제 내용 / 의견:
+  (발생한 화면과 상황을 간단히 적어주세요)</pre>
+
+        <pre id="inquiry-template-en" class="template-box" data-lang="en">[Bibliotheke Support]
+- Device Model: (e.g., iPhone 16)
+- iOS Version: (e.g., iOS 26.0)
+- App Version: (e.g., 1.0.0)
+- Issue / Feedback:
+  (Please describe the screen and what happened)</pre>
+
+        <div class="btn-row">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-copy-target="#inquiry-template-ko"
+            data-copy-target-en="#inquiry-template-en"
+            data-toast-ko="문의 템플릿이 복사되었습니다."
+            data-toast-en="Inquiry template copied."
+          >
+            <span data-lang="ko">문의 템플릿 복사</span>
+            <span data-lang="en">Copy Template</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="quick-links-title">
+        <div class="section-heading">
+          <h2 id="quick-links-title">
+            <span data-lang="ko">먼저 확인해 보세요</span>
+            <span data-lang="en">Helpful Links</span>
+          </h2>
+        </div>
+
+        <div class="card-grid two-col">
+          <a class="card card-link" href="/faq">
+            <div>
+              <div class="card-title-row">
+                <h3>
+                  <span data-lang="ko">자주 묻는 질문 (FAQ)</span>
+                  <span data-lang="en">FAQ</span>
+                </h3>
+                <span class="card-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+              <p class="card-desc" data-lang="ko">직접 입력, 전시 검색 대기 시간, iCloud 동기화 등 자주 묻는 내용을 바로 확인하세요.</p>
+              <p class="card-desc" data-lang="en">Quick answers on manual entry, exhibition search cooldown, and iCloud sync.</p>
+            </div>
+          </a>
+
+          <a class="card card-link" href="/privacy">
+            <div>
+              <div class="card-title-row">
+                <h3>
+                  <span data-lang="ko">개인정보 처리방침</span>
+                  <span data-lang="en">Privacy Policy</span>
+                </h3>
+                <span class="card-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+              <p class="card-desc" data-lang="ko">데이터 보관 구조, 기기 권한, 데이터 초기화 및 삭제 방법을 확인하세요.</p>
+              <p class="card-desc" data-lang="en">Learn how data is stored, how permissions work, and how to delete your records.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/privacy"><span data-lang="ko">개인정보 처리방침</span><span data-lang="en">Privacy Policy</span></a>
+        <a href="/terms"><span data-lang="ko">서비스 이용약관</span><span data-lang="en">Terms of Service</span></a>
+        <a href="/faq"><span data-lang="ko">자주 묻는 질문</span><span data-lang="en">FAQ</span></a>
+        <a href="/support"><span data-lang="ko">지원 및 문의</span><span data-lang="en">Support</span></a>
+      </nav>
+      <div class="footer-meta">
+        <span><a href="mailto:bibliotheke1124@gmail.com">bibliotheke1124@gmail.com</a></span>
+        <span>&copy; 2026 Bibliotheke</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>
