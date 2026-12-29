@@ -134,26 +134,31 @@
         </h2>
         <div data-lang="ko">
           <p>
-            사용자가 책, 영화·드라마, 공연, 전시 정보를 검색·조회하거나 표지·포스터 이미지를 불러올 때, 검색어·ISBN·작품 ID 등 조회에 필요한 최소 요청 정보가 아래 외부 제공처로 직접 전송됩니다.
+            사용자가 책, 영화·드라마, 공연, 전시 정보를 검색·조회하거나 표지·포스터 이미지를 불러올 때, 검색어·ISBN·작품 ID 등 조회에 필요한 최소 요청 정보가 외부 제공처로 전송됩니다(도서 검색은 API 키 보호를 위해 무상태 중계 프록시를 경유하며, 검색어·ISBN·IP는 저장하거나 기록하지 않습니다).
             이 과정에서 발생하는 표준 네트워크 요청 정보에는 각 제공처의 개인정보 처리방침과 약관이 적용됩니다.
           </p>
         </div>
         <div data-lang="en">
           <p>
-            When you search for titles, view details, or load cover/poster images, only the minimum lookup parameters required (such as search keywords, ISBN, or item ID) are sent directly to the respective third-party API provider.
+            When you search for titles, view details, or load cover/poster images, only the minimum lookup parameters required (such as search keywords, ISBN, or item ID) are transmitted to the respective third-party API provider (book lookups pass through a stateless relay proxy to protect API keys, without storing or logging search terms, ISBNs, or IP addresses).
             Standard network request data is subject to each provider's own privacy policy and terms.
           </p>
         </div>
         <ul class="api-list">
           <li>
-            <span class="api-name">Aladin API</span>
-            <span class="caption" data-lang="ko">도서 검색, ISBN 조회 및 베스트셀러 조회</span>
-            <span class="caption" data-lang="en">Book search, ISBN lookup, and bestseller lists</span>
+            <span class="api-name"><span data-lang="ko">국립중앙도서관 ISBN 서지정보 · 사서추천도서 API</span><span data-lang="en">National Library of Korea (NLK) ISBN &amp; Librarian Picks API</span></span>
+            <span class="caption" data-lang="ko">도서 검색, ISBN 조회 및 사서추천도서 조회</span>
+            <span class="caption" data-lang="en">Book search, ISBN lookup, and librarian picks</span>
+          </li>
+          <li>
+            <span class="api-name">YES24 Open API</span>
+            <span class="caption" data-lang="ko">도서 보조 검색 및 상세 조회 (표지·설명은 영구 저장하지 않고 일시 캐시로만 표시)</span>
+            <span class="caption" data-lang="en">Supplemental book search and details (covers/descriptions are shown transiently without permanent storage)</span>
           </li>
           <li>
             <span class="api-name">Google Books API</span>
-            <span class="caption" data-lang="ko">도서 검색 및 도서 정보 보완</span>
-            <span class="caption" data-lang="en">Book search and supplemental book details</span>
+            <span class="caption" data-lang="ko">도서 보조 검색 및 정보 보완</span>
+            <span class="caption" data-lang="en">Supplemental book search and details</span>
           </li>
           <li>
             <span class="api-name">TMDB API</span>
